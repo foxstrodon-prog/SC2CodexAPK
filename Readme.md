@@ -1,0 +1,31 @@
+# SC2 Codex – Patch Notes & APK Releases
+
+Welcome to **SC2 Codex**! This is a free, offline-first tactical companion app built for *StarCraft II* players across Android phones, tablets, and Wear OS smartwatches—designed for instant matchup scouting windows, build order navigation, live army counter & upgrade breakpoint math, and zero-clutter dark readability.
+
+- **Latest Android APK (`v0.0.1.001`):** [`SC2Codex-direct-v0.0.1.001.apk`](apk/SC2Codex-direct-v0.0.1.001.apk) · [**Download Latest Release**](https://github.com/foxstrodon-prog/SC2CodexAPK/releases/latest)
+- **Source Code & CI Repository:** [foxstrodon-prog/SC2Codex](https://github.com/foxstrodon-prog/SC2Codex)
+
+---
+
+### What's New in Version 0.0.1.001 (Build #1)
+
+- **Deep Koprulu Tactical Shell & Faction Accents:** Launched the adaptive phone & Wear OS UI with AMOLED dark surfaces and race-coded accents for **Terran** (`#38BDF8`), **Zerg** (`#C084FC`), and **Protoss** (`#FACC15`), plus Pinned & Recent matchup quick-access cards.
+- **All 9 Matchups & 54 Verified Build Orders (`B1–B3` & `E1–E3`):** Full LotV tactical decks across `TvT`, `TvZ`, `TvP`, `ZvT`, `ZvZ`, `ZvP`, `PvT`, `PvZ`, and `PvP`, each featuring tech-validated chronological timelines, `4:00 / 6:00 / 8:00` macro benchmarks, and real-time economy income/gas-burn saturation calculations.
+- **3-Window Chronological Scouting HUD (216 Triggers):** Interactive `W1` Opener (`1:15–2:30`), `W2` Mid-Game Tech (`3:00–4:45`), and `W3` Late Transition (`5:30+`) selectors that dynamically surface safety alerts, inject override timeline steps, trigger `RE-ROUTE` warnings for blind-countered lab builds, and load scouted enemy comps straight into the Counter Simulator.
+- **Live Army Counter & Upgrade Breakpoint Engine (126 Matchup Matrix Entries):** Adjust enemy Attack/Armor/Shield tiers (`+0..+3`), player upgrades, and signature tech toggles (`Chitinous Plating`, `Combat Shields`, `Resonating Glaives`, `Psionic Storm`, etc.) to inspect hits-to-kill flips, priority queues, and engagement checklists.
+- **Unit, Structure & Upgrade Omnibus + Ladder Maps (152 Entries & 156 Offline Icons):** Searchable offline encyclopedia covering `57` units, `48` structures, `47` upgrades, `3` race macro mechanics, `8` ladder maps, and an interactive Upgrade Breakpoint Lab.
+- **Hardened Direct Auto-Updater & Dual-Flavor Separation:** Integrated HTTPS-only GitHub Releases checking (`foxstrodon-prog/SC2CodexAPK`) with DataStore `ETag` (`304`) caching, exact byte-length verification, `applicationId` + `versionCode` progression checks, SHA-256 signing certificate matching, a home-screen **Update Available** banner, and a 100% offline `store` flavor.
+
+---
+
+## Installation & Updating
+
+1. Download the latest `.apk` from [**Releases**](https://github.com/foxstrodon-prog/SC2CodexAPK/releases/latest) (or from the [`apk/`](apk/) folder above) onto your Android device (`Android 8.0+` / Wear OS).
+2. Open the `.apk` to install **SC2 Codex `v0.0.1.001`**.
+3. For future updates (`v0.0.1.002+`), open the app and tap the **Update Available** banner on the home screen (or navigate to **About & Updates -> Check for Updates**) to download, verify, and upgrade in-place.
+
+---
+
+## Legal
+
+> *StarCraft II* and all associated factions, units, structures, and game terms are trademarks or registered trademarks of Blizzard Entertainment, Inc. SC2 Codex is an independent community fan project and is not affiliated with, endorsed by, or sponsored by Blizzard Entertainment.
