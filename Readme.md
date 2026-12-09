@@ -2,12 +2,17 @@
 
 Welcome to **SC2 Codex**! This is a free, offline-first tactical companion app built for *StarCraft II* players across Android phones, tablets, and Wear OS smartwatches—designed for instant matchup scouting windows, build order navigation, live army counter & upgrade breakpoint math, and zero-clutter dark readability.
 
-- **Latest Android APK (`v0.0.1.001`):** [`SC2Codex-direct-v0.0.1.001.apk`](apk/SC2Codex-direct-v0.0.1.001.apk) · [**Download Latest Release**](https://github.com/foxstrodon-prog/SC2CodexAPK/releases/latest)
-- **Source Code & CI Repository:** [foxstrodon-prog/SC2Codex](https://github.com/foxstrodon-prog/SC2Codex)
+- **Latest Android APK (`v0.0.1.002`):** [SC2Codex-direct-v0.0.1.002.apk](apk/SC2Codex-direct-v0.0.1.002.apk) · [**Download Latest Release**](https://github.com/foxstrodon-prog/SC2CodexAPK/releases/latest)
 
 ---
 
-### What's New in Version 0.0.1.001 (Build #1)
+### What's New in Version 0.0.1.002 (Build #2)
+
+- Added an in-app Patch Notes viewer inside the About screen.
+- Bundled offline release history so version notes load without internet access.
+- Added Wear OS rotary scrolling support in the Patch Notes dialog.
+
+#### Version 0.0.1.001 (Build #1)
 
 - **Deep Koprulu Tactical Shell & Faction Accents:** Launched the adaptive phone & Wear OS UI with AMOLED dark surfaces and race-coded accents for **Terran** (`#38BDF8`), **Zerg** (`#C084FC`), and **Protoss** (`#FACC15`), plus Pinned & Recent matchup quick-access cards.
 - **All 9 Matchups & 54 Verified Build Orders (`B1–B3` & `E1–E3`):** Full LotV tactical decks across `TvT`, `TvZ`, `TvP`, `ZvT`, `ZvZ`, `ZvP`, `PvT`, `PvZ`, and `PvP`, each featuring tech-validated chronological timelines, `4:00 / 6:00 / 8:00` macro benchmarks, and real-time economy income/gas-burn saturation calculations.
