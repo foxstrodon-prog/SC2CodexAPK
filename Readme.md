@@ -26,8 +26,8 @@ Welcome to **SC2 Codex**! This is a free, offline-first tactical companion app b
 ## Installation & Updating
 
 1. Download the latest `.apk` from [**Releases**](https://github.com/foxstrodon-prog/SC2CodexAPK/releases/latest) (or from the [`apk/`](apk/) folder above) onto your Android device (`Android 8.0+` / Wear OS).
-2. Open the `.apk` to install **SC2 Codex `v0.0.1.001`**.
-3. For future updates (`v0.0.1.002+`), open the app and tap the **Update Available** banner on the home screen (or navigate to **About & Updates -> Check for Updates**) to download, verify, and upgrade in-place.
+2. Open the `.apk` to install **SC2 Codex `v0.0.1.002`**.
+3. For future updates (`v0.0.1.003+`), open the app and tap the **Update Available** banner on the home screen (or navigate to **About & Updates -> Check for Updates**) to download, verify, and upgrade in-place.
 
 ---
 
