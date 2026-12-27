@@ -2,11 +2,17 @@
 
 Welcome to **SC2 Codex**! This is a free, offline-first tactical companion app built for *StarCraft II* players across Android phones, tablets, and Wear OS smartwatches—designed for pre-set match build reminders, live late-start catch-up timers, instant matchup scouting windows, live army counter & upgrade breakpoint math, and zero-clutter dark readability.
 
-- **Latest Android APK (`v0.0.1.004`):** [SC2Codex-direct-v0.0.1.004.apk](apk/SC2Codex-direct-v0.0.1.004.apk) · [**Download Latest Release**](https://github.com/foxstrodon-prog/SC2CodexAPK/releases/latest)
+- **Latest Android APK (`v0.0.1.005`):** [SC2Codex-direct-v0.0.1.005.apk](apk/SC2Codex-direct-v0.0.1.005.apk) · [**Download Latest Release**](https://github.com/foxstrodon-prog/SC2CodexAPK/releases/latest)
 
 ---
 
-### What's New in Version 0.0.1.004 (Build #4)
+### What's New in Version 0.0.1.005 (Build #5)
+
+- **Accurate Elapsed Build Timer:** Switched the live build clock to monotonic elapsed time so pauses, time nudges, and screen sleep stay accurate without drifting behind a match.
+- **Build Step Buzz & Saved Switch:** Added haptic step cues (a light tick 5 seconds before a step and a firm buzz when due), silent on manual time jumps and catch-up, with a saved **Step Buzz** switch on phone and watch. Buzz cues require the companion screen to stay open.
+- **Companion Timer Layout Polish:** Enlarged tabular clock digits so time never shifts sideways and added a next-step countdown line directly below the clock on phone and watch.
+
+#### Version 0.0.1.004 (Build #4)
 
 - Fixed upgrade breakpoint side ownership and summary formatting in army counters.
 - Reduced memory allocations during matchup counter and breakpoint evaluations.
@@ -38,8 +44,8 @@ Welcome to **SC2 Codex**! This is a free, offline-first tactical companion app b
 ## Installation & Updating
 
 1. Download the latest `.apk` from [**Releases**](https://github.com/foxstrodon-prog/SC2CodexAPK/releases/latest) (or from the [`apk/`](apk/) folder above) onto your Android device (`Android 8.0+` / Wear OS).
-2. Open the `.apk` to install **SC2 Codex `v0.0.1.004`**.
-3. For future updates (`v0.0.1.005+`), open the app and tap the **Update Available** banner on the home screen (or navigate to **About & Updates -> Check for Updates**) to download, verify, and upgrade in-place.
+2. Open the `.apk` to install **SC2 Codex `v0.0.1.005`**.
+3. For future updates (`v0.0.1.006+`), open the app and tap the **Update Available** banner on the home screen (or navigate to **About & Updates -> Check for Updates**) to download, verify, and upgrade in-place.
 
 ---
 
